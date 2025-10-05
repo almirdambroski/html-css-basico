@@ -1,0 +1,169 @@
+body {
+    padding: 20px;
+    padding-bottom: 500px;
+}p {
+    color: rgb(0, 9, 128);
+    font-size: 30px;
+}
+/* Classe e Ids */
+.meu-paragrafo {
+    background-color: black;
+    color: red;
+}
+#titulo-principal {
+    background-color: yellow ;
+    color: black;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* Elementos da páginas, listas */
+* {  /*técnica padrão para todos os elementos*/
+    font-family: Arial, Helvetica, sans-serif;
+}
+p, h1 { /*tecnica de formatação em lista*/
+    border-bottom: 1px solid red;
+
+    }
+/* Cores */
+.nome-da-cor {
+    color: pink;
+}
+.hexa {
+    color:#324597;
+    background-color: #333;
+}
+.rgb {
+    color: rgb(145, 138, 32);
+}
+/* fontes */
+.serifada { /*tem serifa*/
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.mono-espaçada { /*espaçda regular*/
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sem-serifa { /*sem serifa*/
+    font-family: 'Courier New', Courier, monospace;
+
+}
+/* Sze e Weight */
+.tamanho-fonte-grande {
+    font-size: 54px;
+}
+.tamanho-fonte-pequena {
+    font-size: 12px;
+}
+.peso-fonte {
+    font-weight: 700;
+}
+/* Box Model */
+.box-model {
+    width: 200px;
+    height: 100px;
+    border: 1px solid blue;
+    padding: 20px;
+    margin: 20px;
+}
+
+.transform-maiuscula {
+    text-transform: uppercase;
+
+}
+.transform-minusculo {
+    text-transform: lowercase;
+}
+/* Propiedade de texto */
+.alinhamento {
+    text-align: center;
+}
+/* Espaçamento  entre linhas e letras */
+.espaçamento-tetxo {
+width: 150px;
+line-height: 40px;
+letter-spacing: 8px;
+}
+/* Liks */
+.decoration {
+    text-decoration: none;
+}
+.visitado:visited {
+    color: orange;
+}
+estilo-hover:hover {
+    background-color: aqua;
+}
+/* link Buttun */
+.btn {
+    background-color: aquamarine;
+    border: 3px solid #324597;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    width: 120px;
+    padding: 12px 7px;
+    text-align: center;
+    margin: 20px;
+}
+.btn:hover{
+    background-color: bisque;
+}
+/* Listas */
+.sem-estilo{
+    list-style: none;
+}
+/* Display */
+.inline{
+    width: 50px;
+    height: 50px;
+    background-color: aqua;
+    margin: 5px;
+    display: inline-block; /*p lado lado*/
+    /*display: block; /*um em baixo do outro*/
+}
+.hidden{
+    display: none; /*USado para esconder*/
+}
+/* Posições fixed*/
+.elemento-fixo{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    background-color: aqua;
+    border-bottom: 2px solid #324597;
+    color: #fff;
+}
+/* Pseudo Seletor / Pseudo class */
+.primeiro-elemento p:first-child {
+    color: purple;
+    font-weight: bold;
+}
+/* Pseudo elementos */
+.primeira-letra::first-letter{
+    font-size: 40px;
+    color: blue;
+    background-color: red;
+    padding: 4px;
+}
+/* Especifidade */
+h2{
+    color: red;
+}
+.titulo {
+    color: green;
+}
+#meu-titulo-preferido {
+    color: blue;
+}
+/* !IMPORTANTE */
+h2{
+    color: purple I !important;
+}
+
+/* OBSERVAÇÕES GERAIS */
+/* 1 - A CLASS SEMPRE SE SOBREPÕES A TAG */
